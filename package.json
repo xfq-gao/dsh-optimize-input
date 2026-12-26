@@ -59,7 +59,7 @@
     "build": "tsc -p tsconfig.json && node tools/postbuild.mjs",
     "typecheck": "tsc -p tsconfig.json --noEmit",
     "test": "node test/strategies.test.mjs && node test/diff.test.mjs && node test/store.test.mjs && node test/client.test.mjs && node test/host.test.mjs",
-    "pack:verify": "node tools/verify-pack.mjs",
+    "verify:pack": "node tools/verify-pack.mjs",
     "prepack": "npm run build",
     "prepublishOnly": "npm run typecheck && npm test"
   },
