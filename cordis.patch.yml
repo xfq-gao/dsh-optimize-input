@@ -1,0 +1,6 @@
+# @wangdd/dsh-optimize-input bundle layer: mount the Host plugin; dsh.client loads ./client in the Web GUI.
+- insert:
+    - id: optimize-input
+      name: '@wangdd/dsh-optimize-input'
+      config:
+        enabled: true

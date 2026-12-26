@@ -1,0 +1,70 @@
+{
+  "name": "@wangdd/dsh-optimize-input",
+  "version": "0.4.0",
+  "description": "优化输入：点一下按钮即后台把输入框里的话增强补全为完整需求并自动写回（可撤销写回），不弹窗不阻塞；也可在详细面板里润色、分点、精简、正式表达或两版对照。",
+  "license": "MIT",
+  "author": "wangdd",
+  "homepage": "https://github.com/wangdd/dsh-optimize-input#readme",
+  "bugs": {
+    "url": "https://github.com/wangdd/dsh-optimize-input/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wangdd/dsh-optimize-input.git"
+  },
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "dsh-plugin",
+    "optimize-input",
+    "prompt"
+  ],
+  "type": "module",
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "lib",
+    "locale",
+    "docs",
+    "cordis.patch.yml",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "dsh": {
+    "engines": {
+      "dsh": ">=0.3.0-rc.5 <0.4.0"
+    },
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-api-remotes"
+      ]
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json && node tools/postbuild.mjs",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "node test/strategies.test.mjs && node test/diff.test.mjs && node test/store.test.mjs && node test/client.test.mjs && node test/host.test.mjs",
+    "pack:verify": "node tools/verify-pack.mjs",
+    "prepack": "npm run build",
+    "prepublishOnly": "npm run typecheck && npm test"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.5",
+    "typescript": "^5.7.3"
+  }
+}

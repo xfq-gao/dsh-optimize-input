@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Draft optimizer",
+    "description": "One click on Optimize input runs in the background — no modal, no blocking — rewriting your composer text into a complete, actionable request; you can keep typing or switch away. It auto-writes when the draft is unchanged and every write can be undone; failures show a reason and retry. Open details for diff, five scores, polish, structured points, concise, formal or A/B modes. It never edits session prompts.",
+    "detail": "docs/DETAIL.md"
+  }
+}
