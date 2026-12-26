@@ -4,13 +4,13 @@
   "description": "优化输入：点一下按钮即后台把输入框里的话增强补全为完整需求并自动写回（可撤销写回），不弹窗不阻塞；也可在详细面板里润色、分点、精简、正式表达或两版对照。",
   "license": "MIT",
   "author": "wangdd",
-  "homepage": "https://github.com/wangdd/dsh-optimize-input#readme",
+  "homepage": "https://github.com/xfq-gao/dsh-optimize-input#readme",
   "bugs": {
-    "url": "https://github.com/wangdd/dsh-optimize-input/issues"
+    "url": "https://github.com/xfq-gao/dsh-optimize-input/issues"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/wangdd/dsh-optimize-input.git"
+    "url": "git+https://github.com/xfq-gao/dsh-optimize-input.git"
   },
   "keywords": [
     "dsh",

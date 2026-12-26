@@ -1,6 +1,6 @@
 # 优化输入（@wangdd/dsh-optimize-input）
 
-> 仓库：[github.com/wangdd/dsh-optimize-input](https://github.com/wangdd/dsh-optimize-input) · 许可证：[MIT](LICENSE)
+> 仓库：[github.com/xfq-gao/dsh-optimize-input](https://github.com/xfq-gao/dsh-optimize-input) · 许可证：[MIT](LICENSE)
 
 在 DSH 输入框的工具行加入「优化输入」按钮。它优化的是**你此刻写在输入框里的那段话**——问题、需求、说明、提醒、零散口语笔记——把表达改得更完整、清楚、可执行，再由你决定要不要写回草稿。
 
@@ -47,13 +47,13 @@
 
 ### 方式一：用 `.tgz` 安装包（推荐）
 
-从 [Releases](https://github.com/wangdd/dsh-optimize-input/releases) 下载 `wangdd-dsh-optimize-input-0.4.0.tgz`，或使用仓库里 `npm pack` 打出的包：
+从 [Releases](https://github.com/xfq-gao/dsh-optimize-input/releases) 下载 `wangdd-dsh-optimize-input-0.4.0.tgz`，或使用仓库里 `npm pack` 打出的包：
 
 ```sh
 dsh plugin --profile desktop add ./wangdd-dsh-optimize-input-0.4.0.tgz
 
 # 也可以直接给 GitHub Release 附件地址
-dsh plugin --profile desktop add https://github.com/wangdd/dsh-optimize-input/releases/download/v0.4.0/wangdd-dsh-optimize-input-0.4.0.tgz
+dsh plugin --profile desktop add https://github.com/xfq-gao/dsh-optimize-input/releases/download/v0.4.0/wangdd-dsh-optimize-input-0.4.0.tgz
 ```
 
 安装完成后重启 DSH（Web 版刷新浏览器页面），输入框工具行会出现「优化输入」按钮。
@@ -67,7 +67,7 @@ dsh plugin --profile desktop add @wangdd/dsh-optimize-input
 ### 方式三：源码链接（本地开发 / 改代码时）
 
 ```sh
-git clone https://github.com/wangdd/dsh-optimize-input.git
+git clone https://github.com/xfq-gao/dsh-optimize-input.git
 cd dsh-optimize-input
 npm install && npm run build
 node tools/register-profile.mjs "$DSH_HOME/profiles/desktop"

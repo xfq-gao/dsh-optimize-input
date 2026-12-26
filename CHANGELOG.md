@@ -22,4 +22,4 @@
 - 每个会话保留最近 50 条优化记录；输入上限 20 万字符；原文与改写不做 `{{...}}` 插值。
 - 旧版提示词工程记录仍可查看历史，但只读，不提供写回。
 
-[0.4.0]: https://github.com/wangdd/dsh-optimize-input/releases/tag/v0.4.0
+[0.4.0]: https://github.com/xfq-gao/dsh-optimize-input/releases/tag/v0.4.0
